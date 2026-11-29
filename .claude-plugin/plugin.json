@@ -1,9 +1,9 @@
 {
   "name": "linkedin-godmode-plugin",
-  "version": "0.1.3",
+  "version": "0.1.5",
   "description": "Agent-operated generic browser and HTTP primitives for personal LinkedIn workflows using local Chromium/Chrome, Browserbase, or Anchor Browser.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "samihalawa@gmail.com",
     "url": "https://samihalawa.com/"
   },

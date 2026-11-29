@@ -1,9 +1,9 @@
 {
   "name": "linkedin-godmode-plugin",
-  "version": "0.1.3",
+  "version": "0.1.5",
   "description": "Agent-operated generic browser and HTTP primitives for personal LinkedIn workflows using local Chromium/Chrome, Browserbase, or Anchor Browser.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "samihalawa@gmail.com",
     "url": "https://samihalawa.com/"
   },
@@ -26,7 +26,7 @@
         "displayName": "LinkedIn Godmode",
         "shortDescription": "Browser and network workflows",
         "longDescription": "Use generic browser, network, JavaScript and HTTP primitives for your authorized LinkedIn workflows. Inspect the current session, capture the relevant request shape, and carry out explicit actions through local Chrome/Chromium, Browserbase or Anchor Browser. Includes five agent skills and a deterministic CLI. Requires Node.js, installed package dependencies, a configured browser provider and your own authenticated session; no hosted browser account or login is bundled.",
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "category": "Developer Tools",
         "capabilities": [
           "Interactive",

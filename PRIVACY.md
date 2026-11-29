@@ -1,6 +1,6 @@
 # LinkedIn Godmode privacy information
 
-This is an independent local browser and HTTP integration maintained by Sami Halawa. The package is not operated by LinkedIn. Requested browser or HTTP actions send data to the sites you navigate to or explicitly address. Browserbase or Anchor Browser receives session and task data when you choose and configure that hosted provider.
+This is an independent local browser and HTTP integration maintained by Agents AI Ltd. The package is not operated by LinkedIn. Requested browser or HTTP actions send data to the sites you navigate to or explicitly address. Browserbase or Anchor Browser receives session and task data when you choose and configure that hosted provider.
 
 Plugin startup may download and cache the pinned `linkedin-godmode@0.1.3` package and dependencies from npm; this bootstrap does not upload your shared Chrome profile or authentication data to npm.
 

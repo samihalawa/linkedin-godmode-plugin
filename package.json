@@ -4,7 +4,7 @@
   "description": "Generic browser and HTTP primitives for agent-operated LinkedIn workflows via local Chromium/Chrome, Browserbase, or Anchor Browser.",
   "type": "module",
   "license": "MIT",
-  "author": "Sami Halawa",
+  "author": "Agents AI Ltd.",
   "homepage": "https://github.com/samihalawa/linkedin-godmode-plugin#readme",
   "repository": {
     "type": "git",
